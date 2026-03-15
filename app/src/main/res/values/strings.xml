@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">AAB Installer</string>
+    <string name="header_subtitle">Internal AAB Distribution Simplified</string>
+    <string name="uploaded_bundles">Available Bundles</string>
+    <string name="bundle_count">%1$d %2$s</string>
+    <string name="bundle_count_one">bundle</string>
+    <string name="bundle_count_other">bundles</string>
+    <string name="install">Install</string>
+    <string name="installing">Installing…</string>
+    <string name="no_bundles_title">No bundles yet</string>
+    <string name="no_bundles_subtitle">Bundles will appear here when available on the server.</string>
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+    <string name="notification_channel_install_name">Install progress</string>
+    <string name="notification_channel_install_desc">Shows progress when downloading and installing bundles.</string>
+    <string name="notification_downloading">Downloading %1$s…</string>
+    <string name="notification_download_complete">Download complete – %1$s</string>
+    <string name="notification_installing">Installing %1$s…</string>
+    <string name="notification_ready_install">Ready to install – tap to confirm</string>
+    <string name="notification_installed">%1$s installed</string>
+    <string name="notification_failed">Installation failed</string>
+    <string name="error_network">Network error. Check server URL and connection.</string>
+    <string name="error_generic">Something went wrong.</string>
+    <string name="fgs_special_use_justification">Downloading and installing app bundles from the AabOps distribution server. This does not match data sync, media playback, or other predefined foreground service types.</string>
+</resources>
